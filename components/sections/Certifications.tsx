@@ -35,7 +35,7 @@ const certs = [
 ];
 
 const achievements = [
-    { label: "Total Problems Solved", value: "1800+", icon: Trophy, color: "text-yellow-400" },
+    { label: "Total Problems Solved", value: "1000+", icon: Trophy, color: "text-yellow-400" },
     { label: "CodeChef Streak", value: "700+ Days", icon: Flame, color: "text-orange-500" },
     { label: "GeeksForGeeks Streak", value: "300+ Days", icon: Shield, color: "text-teal-500" },
     { label: "LeetCode Streak", value: "300+ Days", icon: HandMetal, color: "text-indigo-500" },

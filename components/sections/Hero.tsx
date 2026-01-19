@@ -34,10 +34,18 @@ const Hero = () => {
                     <TypewriterText text="B.Tech CSE | ML ▪ MERN ▪ AI ▪ CP" delay={3.5} className="text-white/80" />
                 </div>
                 <div className="mt-12 flex gap-6 pointer-events-auto">
-                    <button className="px-8 py-3 rounded-md bg-cyan-600/20 border border-cyan-500/50 hover:bg-cyan-500/40 transition-all text-cyan-100 font-mono text-sm tracking-wider backdrop-blur-sm shadow-[0_0_15px_rgba(6,182,212,0.5)]">
+                    <a
+                        href="RESUME_DRIVE_LINK"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-8 py-3 rounded-md bg-cyan-600/20 border border-cyan-500/50 hover:bg-cyan-500/40 transition-all text-cyan-100 font-mono text-sm tracking-wider backdrop-blur-sm shadow-[0_0_15px_rgba(6,182,212,0.5)]">
                         DOWNLOAD RESUME
-                    </button>
-                    <button className="px-8 py-3 rounded-md bg-white/5 border border-white/10 hover:bg-white/10 transition-all text-white font-mono text-sm tracking-wider backdrop-blur-sm">
+                    </a>
+                    <button
+                        onClick={() => {
+                            document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+                        }}
+                        className="px-8 py-3 rounded-md bg-white/5 border border-white/10 hover:bg-white/10 transition-all text-white font-mono text-sm tracking-wider backdrop-blur-sm">
                         VIEW PROJECTS
                     </button>
                 </div>

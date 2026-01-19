@@ -163,7 +163,7 @@ const Projects = () => {
         : projects.filter(p => p.category.includes(filter) || p.tech.includes(filter));
 
     return (
-        <section className="relative w-full py-24 bg-black">
+        <section id="projects" className="relative w-full py-24 bg-black">
             <div className="max-w-7xl mx-auto px-4">
                 <motion.div
                     initial={{ opacity: 0 }}

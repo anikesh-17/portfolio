@@ -32,14 +32,18 @@ const About = () => {
                     </div>
 
                     {/* Quick Stats Grid */}
-                    <div className="grid grid-cols-2 gap-4 pt-4">
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-4 pt-4">
                         <div className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/50 transition-colors">
-                            <h3 className="text-3xl font-bold text-cyan-400">1500+</h3>
-                            <p className="text-sm text-gray-400">Coding Problems</p>
+                            <h3 className="text-3xl font-bold text-cyan-400">1000+</h3>
+                            <p className="text-sm text-gray-400">Coding Problems Solved</p>
                         </div>
                         <div className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/50 transition-colors">
                             <h3 className="text-3xl font-bold text-purple-400">5+</h3>
-                            <p className="text-sm text-gray-400">Projects</p>
+                            <p className="text-sm text-gray-400">Projects Developed</p>
+                        </div>
+                        <div className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-green-500/50 transition-colors">
+                            <h3 className="text-3xl font-bold text-green-400">30+</h3>
+                            <p className="text-sm text-gray-400">Participated in Hackathons</p>
                         </div>
                     </div>
                 </motion.div>

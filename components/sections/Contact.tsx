@@ -47,8 +47,8 @@ const Contact = () => {
                         <motion.a
                             key={social.name}
                             href={social.link}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            target={social.link.startsWith("mailto") ? undefined : "_blank"}
+                            rel={social.link.startsWith("mailto") ? undefined : "noopener noreferrer"}
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             whileHover={{ scale: 1.05 }}
@@ -65,7 +65,9 @@ const Contact = () => {
 
                 <div className="mt-16">
                     <p className="text-zinc-600 text-sm">
-                        Built with &#x2661; by Anikesh Sharma.
+                        {/* Built with &#x2661; by Anikesh Sharma. */}
+                        Fueled by vibe coding &#x2661;<br />
+                        Designed, developed & deployed by Anikesh Sharma
                     </p>
                 </div>
             </div>
