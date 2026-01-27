@@ -48,9 +48,10 @@ const ProjectModal = ({ project, onClose }: { project: any; onClose: () => void 
                         {project.title}
                     </h3>
 
-                    <p className="text-gray-300 leading-relaxed mb-8">
-                        {project.description}
-                    </p>
+                    <p
+                        className="text-gray-300 leading-relaxed mb-8 whitespace-pre-line"
+                        dangerouslySetInnerHTML={{ __html: project.description }}
+                    />
 
                     <div className="mb-8">
                         <h4 className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-4">Technologies</h4>
@@ -117,9 +118,10 @@ const ProjectCard = ({ project, index, onDetails }: { project: any; index: numbe
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">
                     {project.title}
                 </h3>
-                <p className="text-gray-400 text-sm mb-4 line-clamp-2 flex-grow">
-                    {project.description}
-                </p>
+                <p
+                    className="text-gray-400 text-sm mb-4 line-clamp-2 flex-grow"
+                    dangerouslySetInnerHTML={{ __html: project.description }}
+                />
 
                 <div className="flex flex-wrap gap-2 mb-6">
                     {project.tech.map((t: string) => (

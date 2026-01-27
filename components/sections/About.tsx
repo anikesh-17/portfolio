@@ -42,7 +42,7 @@ const About = () => {
                             <p className="text-sm text-gray-400">Projects Developed</p>
                         </div>
                         <div className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-green-500/50 transition-colors">
-                            <h3 className="text-3xl font-bold text-green-400">30+</h3>
+                            <h3 className="text-3xl font-bold text-green-400">15+</h3>
                             <p className="text-sm text-gray-400">Participated in Hackathons</p>
                         </div>
                     </div>
