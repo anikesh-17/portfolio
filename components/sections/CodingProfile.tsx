@@ -103,7 +103,7 @@ const platforms = [
 
 const CodingProfile = () => {
     return (
-        <section className="relative w-full py-24 bg-zinc-950 border-t border-white/5 overflow-hidden">
+        <section id="coding-profiles" className="relative w-full py-24 bg-zinc-950 border-t border-white/5 overflow-hidden">
             <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:40px_40px] opacity-20" />
 
             <div className="max-w-7xl mx-auto px-4 relative z-10">

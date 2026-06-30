@@ -29,7 +29,7 @@ const socialLinks = [
 
 const Contact = () => {
     return (
-        <section className="relative w-full py-24 bg-black border-t border-white/5">
+        <section id="contact" className="relative w-full py-24 bg-black border-t border-white/5">
             <div className="max-w-4xl mx-auto px-4 text-center">
                 <motion.h2
                     initial={{ opacity: 0, y: 20 }}

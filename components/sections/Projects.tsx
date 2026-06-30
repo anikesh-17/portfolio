@@ -48,7 +48,7 @@ const ProjectModal = ({ project, onClose }: { project: any; onClose: () => void 
                         {project.title}
                     </h3>
 
-                    <p
+                    <div
                         className="text-gray-300 leading-relaxed mb-8 whitespace-pre-line"
                         dangerouslySetInnerHTML={{ __html: project.description }}
                     />
@@ -118,7 +118,7 @@ const ProjectCard = ({ project, index, onDetails }: { project: any; index: numbe
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">
                     {project.title}
                 </h3>
-                <p
+                <div
                     className="text-gray-400 text-sm mb-4 line-clamp-2 flex-grow"
                     dangerouslySetInnerHTML={{ __html: project.description }}
                 />
@@ -158,11 +158,14 @@ const ProjectCard = ({ project, index, onDetails }: { project: any; index: numbe
 const Projects = () => {
     const [filter, setFilter] = useState("All");
     const [selectedProject, setSelectedProject] = useState<any>(null);
-    const categories = ["All", "MERN", "AI", "ML", "App", "NLP"];
+    const categories = ["All", "MERN", "Salesforce", "AI", "ML", "App", "NLP"];
 
     const filteredProjects = filter === "All"
         ? projects
-        : projects.filter(p => p.category.includes(filter) || p.tech.includes(filter));
+        : projects.filter(p => 
+            p.category.toLowerCase().includes(filter.toLowerCase()) || 
+            p.tech.some(t => t.toLowerCase().includes(filter.toLowerCase()))
+        );
 
     return (
         <section id="projects" className="relative w-full py-24 bg-black">

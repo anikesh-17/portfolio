@@ -1,18 +1,61 @@
 export const projects = [
   // 🔥 Highlight Project
 
+  // <------------------MediForce------------------------------->
+  {
+    title: "MediForce – Smart Healthcare Appointment & Patient Management System",
+    category: "Salesforce",
+    tech: [
+      "Salesforce CRM",
+      "Lightning Web Components (LWC)",
+      "Apex",
+      "SOQL",
+      "Salesforce Flow",
+      "Apex Triggers",
+      "Einstein Bot",
+      "Lightning App Builder",
+      "Salesforce CLI",
+      "VS Code"
+    ],
+    description: `MediForce is a Salesforce-powered healthcare management system designed to simplify patient registration, appointment scheduling, and medical record management. It leverages Salesforce automation, Lightning Web Components, Apex, and Flows to streamline hospital operations while improving communication between patients and healthcare providers.
+
+MediForce is a comprehensive healthcare management solution built on the Salesforce Platform to digitize and automate patient care workflows. The system enables seamless patient registration, appointment scheduling, medical history management, and automated notifications, reducing manual effort and improving operational efficiency.
+
+The application utilizes <strong>Lightning Web Components (LWC)</strong> to deliver an intuitive user interface for patient registration and appointment booking. Custom Salesforce objects store patient and appointment information, while <strong>Salesforce Flows</strong> automate routine healthcare processes without requiring manual intervention.
+
+To enhance business logic and automation, the project incorporates <strong>Apex Triggers</strong> for email notifications, ensuring patients and doctors receive appointment confirmations instantly. An <strong>Einstein Bot</strong> further improves the user experience by collecting patient details and automatically creating appointment records through conversational interactions.
+
+By combining Salesforce CRM capabilities with declarative automation and custom development, MediForce provides an efficient, scalable, and user-friendly healthcare appointment management system.
+
+<strong>Key Features:</strong>
+• Patient Registration using Lightning Web Components (LWC)
+• Appointment Booking & Management
+• Medical History Management
+• Custom Salesforce Objects
+• Automated Salesforce Flows
+• Apex Trigger-based Email Notifications
+• Einstein Bot for Appointment Assistance
+• Responsive Salesforce Lightning Experience
+• Secure CRM Data Management`,
+    image:
+      "/images/mediforce_home.png",
+    github: "https://github.com/anikesh-17",
+    demo: "#",
+  },
+
   // <------------------JEEVA------------------------------->
   {
-    title: "JEEVA (in progress)",
+    title: "JEEVA - Digital Health Record Management System",
     category: "Full-Stack | MERN",
     tech: [
       "MERN",
       "Python",
       "Flask",
-      "SQL",
+      "ML",
+      "Blockchain",
       "MongoDB",
-      "JWT Authentication",
       "Git",
+      "Firebase",
     ],
     description: `Developed JEEVA (Joint Enterprise for Excellence in Vitality Assurance), a scalable Digital Health Record Management System aimed at secure storage, management, and analysis of patient medical data. The system enables centralized access to electronic health records, improves healthcare data accuracy, and supports data-driven decision-making through integrated machine learning services.
 
@@ -43,8 +86,55 @@ export const projects = [
     <u>Contributers</u> - Anikesh Sharma, Anuj Raghuwanshi, Amarjeet Kumar
     
     `,
+    image: "/images/jeeva_home.png",
+    github: "https://github.com/anikesh-17/JEEVA",
+    demo: "https://jeeva-frontend.onrender.com/",
+  },
+
+  // <------------------CalenForce------------------------------->
+  {
+    title: "CalenForce – Enterprise Event & Calendar Management System",
+    category: "Salesforce",
+    tech: [
+      "Salesforce CRM",
+      "Lightning Web Components (LWC)",
+      "Apex",
+      "SOQL",
+      "Queueable Apex",
+      "Batch Apex",
+      "Scheduled Apex",
+      "FullCalendar.js",
+      "Lightning App Builder",
+      "Salesforce CLI",
+      "VS Code",
+      "Git",
+      "GitHub"
+    ],
+    description: `CalenForce is a Salesforce-powered event and calendar management system that enables organizations to efficiently schedule, manage, and track events through an interactive calendar interface. Built with Lightning Web Components, Apex, and Salesforce automation, it streamlines event planning with real-time updates, conflict detection, and automated reminders.
+
+CalenForce is a comprehensive enterprise event management solution built on the Salesforce Platform to simplify event scheduling, coordination, and calendar management. The application centralizes event planning while reducing manual effort through automation and real-time data synchronization.
+
+The system utilizes <strong>Lightning Web Components (LWC)</strong> along with <strong>FullCalendar.js</strong> to provide an interactive calendar interface where users can create, update, delete, and reschedule events using drag-and-drop functionality. Custom Salesforce objects securely store event information, while Apex controllers efficiently manage communication between the user interface and Salesforce database.
+
+To improve productivity and ensure timely communication, the application incorporates <strong>Queueable Apex</strong>, <strong>Batch Apex</strong>, and <strong>Scheduled Apex</strong> for automated event notifications and reminder processing. Built-in conflict detection prevents overlapping events, helping users manage schedules more effectively while minimizing scheduling errors.
+
+By combining Salesforce CRM capabilities with modern Lightning development and asynchronous Apex processing, CalenForce delivers a scalable, responsive, and intelligent event management platform suitable for enterprise scheduling and organizational collaboration.
+
+<strong>Key Features:</strong>
+• Interactive Calendar Interface using FullCalendar.js
+• Event Creation, Editing & Deletion
+• Drag-and-Drop Event Rescheduling
+• Real-time Calendar Updates
+• Event Conflict Detection
+• Custom Salesforce Objects
+• Apex Controllers with SOQL Integration
+• Queueable Apex for Event Notifications
+• Batch Apex for Automated Reminder Processing
+• Scheduled Apex for Timely Event Reminders
+• Responsive Salesforce Lightning Experience
+• Secure CRM-based Event Management`,
     image:
-      "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&q=80&w=800",
     github: "https://github.com/anikesh-17",
     demo: "#",
   },

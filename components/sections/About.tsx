@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const About = () => {
     return (
-        <section className="relative w-full min-h-screen z-10 bg-gradient-to-b from-black via-zinc-900 to-black py-20">
+        <section id="about" className="relative w-full min-h-screen z-10 bg-gradient-to-b from-black via-zinc-900 to-black py-20">
             <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
                 {/* Left: Text Content */}
@@ -20,10 +20,10 @@ const About = () => {
                     </h2>
                     <div className="text-gray-300 text-lg md:text-xl leading-relaxed space-y-4">
                         <p>
-                            I am <span className="text-cyan-400 font-bold">Anikesh Sharma</span>, a B.Tech CSE student with a passion for building intelligent systems. My journey revolves around <span className="text-purple-400">Machine Learning</span>, <span className="text-green-400">MERN Stack</span>, and <span className="text-blue-400">Competitive Programming</span>.
+                            I am <span className="text-cyan-400 font-bold">Anikesh Sharma</span>, a B.Tech CSE student passionate about building intelligent and scalable software solutions. My journey spans <span className="text-purple-400">Machine Learning</span>, <span className="text-orange-400">Salesforce Development</span>, <span className="text-green-400">MERN Stack</span>, and <span className="text-blue-400">Competitive Programming</span>.
                         </p>
                         <p>
-                            Whether it's training ML models, crafting full-stack web apps, or solving algorithmic challenges, I thrive on the edge of innovation.
+                            Whether it's developing AI-powered applications, building full-stack web platforms, creating scalable Salesforce solutions with Apex, Lightning Web Components (LWC), and Flows, or solving algorithmic challenges, I enjoy turning innovative ideas into impactful products.
                         </p>
                     </div>
 

@@ -1,9 +1,41 @@
 "use client";
 import React from "react";
 import { motion } from "framer-motion";
-import { Award, ExternalLink, Trophy, Disc, Flame, Shield, HandMetal } from "lucide-react";
+import { Award, ExternalLink } from "lucide-react";
 
 const certs = [
+    {
+        title: "Microsoft Certified: Azure Fundamentals",
+        issuer: "Microsoft",
+        date: "2026",
+        desc: "Foundational knowledge of cloud concepts, core Azure services, security, privacy, and compliance.",
+        color: "from-blue-500 to-sky-500",
+        verifyUrl: "https://www.credly.com/badges/9267d413-d7a3-4ef8-ba49-b5abebb633dd/public_url",
+    },
+    {
+        title: "CIS - Data Foundations (CMDB and CSDM)",
+        issuer: "ServiceNow",
+        date: "2026",
+        desc: "Core implementation skills for ServiceNow Configuration Management Database and Common Service Data Model.",
+        color: "from-emerald-500 to-green-600",
+        verifyUrl: "https://www.credly.com/badges/01df0f49-bd39-4b80-9209-a8b3a996ac63/public_url",
+    },
+    {
+        title: "SAP Certified - Back-End Developer - ABAP Cloud",
+        issuer: "SAP",
+        date: "2026",
+        desc: "Expertise in building cloud-ready business apps and backend logic using ABAP Cloud.",
+        color: "from-blue-600 to-indigo-800",
+        verifyUrl: "https://www.credly.com/badges/83736e6d-c667-4a3b-a654-156282b79c91/public_url",
+    },
+    {
+        title: "Google Cloud Computing Foundations",
+        issuer: "Google Cloud",
+        date: "2025",
+        desc: "Core principles of cloud computing, infrastructure, analytics, and security on Google Cloud Platform.",
+        color: "from-red-500 to-yellow-500",
+        verifyUrl: "https://www.credly.com/badges/0a303ee5-67fe-42dd-b1e3-4dd4499b55e6/public_url",
+    },
     {
         title: "OCI Generative AI Professional",
         issuer: "Oracle",
@@ -33,16 +65,6 @@ const certs = [
         color: "from-cyan-500 to-blue-500",
     },
 ];
-
-const achievements = [
-    { label: "Total Problems Solved", value: "1000+", icon: Trophy, color: "text-yellow-400" },
-    { label: "CodeChef Streak", value: "700+ Days", icon: Flame, color: "text-orange-500" },
-    { label: "GeeksForGeeks Streak", value: "300+ Days", icon: Shield, color: "text-teal-500" },
-    { label: "LeetCode Streak", value: "300+ Days", icon: HandMetal, color: "text-indigo-500" },
-    { label: "CodeChef Badge", value: "Diamond", icon: Disc, color: "text-purple-400" },
-    { label: "GFG Challenge", value: "100% Completed", icon: Award, color: "text-green-400" },
-];
-
 
 
 const CertCard = ({ cert, index }: { cert: any; index: number }) => {
@@ -74,9 +96,20 @@ const CertCard = ({ cert, index }: { cert: any; index: number }) => {
 
                 <div className="mt-6 pt-4 border-t border-white/10 flex justify-between items-center text-xs text-gray-500 font-mono">
                     <span>{cert.date}</span>
-                    <span className="flex items-center gap-1 group-hover:text-cyan-400 cursor-pointer">
-                        Verify <ExternalLink size={10} />
-                    </span>
+                    {cert.verifyUrl ? (
+                        <a
+                            href={cert.verifyUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-1 group-hover:text-cyan-400 cursor-pointer hover:underline"
+                        >
+                            Verify <ExternalLink size={10} />
+                        </a>
+                    ) : (
+                        <span className="flex items-center gap-1 opacity-45 cursor-not-allowed">
+                            Verify <ExternalLink size={10} />
+                        </span>
+                    )}
                 </div>
             </div>
         </motion.div>
@@ -85,7 +118,7 @@ const CertCard = ({ cert, index }: { cert: any; index: number }) => {
 
 const Certifications = () => {
     return (
-        <section className="relative w-full py-24 bg-zinc-950 overflow-hidden">
+        <section id="certifications" className="relative w-full py-24 bg-zinc-950 overflow-hidden">
             <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:40px_40px] opacity-20" />
 
             <div className="max-w-7xl mx-auto px-4 relative z-10">
@@ -94,26 +127,8 @@ const Certifications = () => {
                     whileInView={{ opacity: 1, y: 0 }}
                     className="text-4xl md:text-6xl font-bold text-center text-white mb-16"
                 >
-                    Certifications <span className="text-gray-600">&</span> <br />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-500">Achievements</span>
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">Certifications</span>
                 </motion.h2>
-
-                {/* Major Achievements Row */}
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-16">
-                    {achievements.map((ach, i) => (
-                        <motion.div
-                            key={i}
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ delay: i * 0.1 }}
-                            className="bg-zinc-900/50 border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:bg-zinc-800/50 transition-colors"
-                        >
-                            <ach.icon className={`w-8 h-8 ${ach.color} mb-2`} />
-                            <h3 className="text-2xl font-bold text-white">{ach.value}</h3>
-                            <p className="text-xs text-gray-400 uppercase tracking-wider">{ach.label}</p>
-                        </motion.div>
-                    ))}
-                </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 perspective-1000">
                     {certs.map((c, i) => (

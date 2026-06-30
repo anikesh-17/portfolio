@@ -8,7 +8,8 @@ import {
     Cpu,
     Wrench,
     Terminal,
-    Palette
+    Palette,
+    Cloud
 } from "lucide-react";
 
 const skillCategories = [
@@ -19,6 +20,27 @@ const skillCategories = [
         color: "text-blue-400",
         border: "border-blue-500/20",
         bg: "bg-blue-500/10"
+    },
+    {
+        title: "Salesforce CRM",
+        icon: Cloud,
+        skills: [
+            "Salesforce CRM",
+            "Apex",
+            "Lightning Web Components (LWC)",
+            "SOQL",
+            "Apex Triggers",
+            "Salesforce Flow",
+            "Lightning App Builder",
+            "Salesforce CLI (SFDX)",
+            "Batch Apex",
+            "Queueable Apex",
+            "Scheduled Apex",
+            "Einstein Bots"
+        ],
+        color: "text-sky-400",
+        border: "border-sky-500/20",
+        bg: "bg-sky-500/10"
     },
     {
         title: "Web Development",
@@ -56,7 +78,7 @@ const skillCategories = [
 
 const Skills = () => {
     return (
-        <section className="relative w-full py-24 bg-zinc-950 border-t border-white/5 overflow-hidden">
+        <section id="skills" className="relative w-full py-24 bg-zinc-950 border-t border-white/5 overflow-hidden">
             <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:40px_40px] opacity-20" />
 
             <div className="max-w-7xl mx-auto px-4 relative z-10">
