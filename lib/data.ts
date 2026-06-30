@@ -38,7 +38,7 @@ By combining Salesforce CRM capabilities with declarative automation and custom 
 • Responsive Salesforce Lightning Experience
 • Secure CRM Data Management`,
     image:
-      "/images/mediforce_home.png",
+      "images/mediforce_home.png",
     github: "https://github.com/anikesh-17",
     demo: "#",
   },
@@ -86,7 +86,7 @@ By combining Salesforce CRM capabilities with declarative automation and custom 
     <u>Contributers</u> - Anikesh Sharma, Anuj Raghuwanshi, Amarjeet Kumar
     
     `,
-    image: "/images/jeeva_home.png",
+    image: "images/jeeva_home.png",
     github: "https://github.com/anikesh-17/JEEVA",
     demo: "https://jeeva-frontend.onrender.com/",
   },
