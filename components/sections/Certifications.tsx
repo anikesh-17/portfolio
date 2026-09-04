@@ -5,6 +5,14 @@ import { Award, ExternalLink } from "lucide-react";
 
 const certs = [
     {
+        title: "Salesforce Certified Platform Developer I",
+        issuer: "Salesforce",
+        date: "2026",
+        desc: "Skills in building custom applications on the Salesforce platform using Apex and Visualforce.",
+        color: "from-sky-500 to-blue-600",
+        verifyUrl: "https://www.salesforce.com/trailblazer/anikesh17/",
+    },
+    {
         title: "Microsoft Certified: Azure Fundamentals",
         issuer: "Microsoft",
         date: "2026",
