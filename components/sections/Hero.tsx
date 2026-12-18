@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const specializations = [
     { text: "Salesforce CRM", color: "from-sky-400 to-blue-500" },
+    { text: "Teamcenter X", color: "from-teal-400 to-emerald-600" },
     { text: "Machine Learning", color: "from-purple-400 to-pink-500" },
     { text: "MERN Stack", color: "from-green-400 to-emerald-500" },
     { text: "AI Solutions", color: "from-cyan-400 to-blue-500" },
@@ -70,7 +71,7 @@ const Hero = () => {
                 </div>
                 <div className="mt-12 flex gap-6 pointer-events-auto">
                     <a
-                        href="RESUME_DRIVE_LINK"
+                        href="https://drive.google.com/file/d/1hpKjnNRLJrnFuaPPopNilgH4bvGaNFcH/view?usp=sharing"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="px-8 py-3 rounded-md bg-cyan-600/20 border border-cyan-500/50 hover:bg-cyan-500/40 transition-all text-cyan-100 font-mono text-sm tracking-wider backdrop-blur-sm shadow-[0_0_15px_rgba(6,182,212,0.5)]">

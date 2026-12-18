@@ -5,6 +5,14 @@ import { Award, ExternalLink } from "lucide-react";
 
 const certs = [
     {
+        title: "Siemens Teamcenter X Certified Associate",
+        issuer: "Siemens",
+        date: "2026",
+        desc: "PLM (Product Lifecycle Management) / Teamcenter X.",
+        color: "from-teal-500 to-cyan-600",
+        verifyUrl: "https://www.credly.com/badges/b6f5d7a2-f4e1-429e-aab1-30ab743bab93/public_url",
+    },
+    {
         title: "Salesforce Certified Platform Developer I",
         issuer: "Salesforce",
         date: "2026",

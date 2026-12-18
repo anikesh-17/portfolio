@@ -20,7 +20,7 @@ const About = () => {
                     </h2>
                     <div className="text-gray-300 text-lg md:text-xl leading-relaxed space-y-4">
                         <p>
-                            I am <span className="text-cyan-400 font-bold">Anikesh Sharma</span>, a B.Tech CSE student passionate about building intelligent and scalable software solutions. My journey spans <span className="text-purple-400">Machine Learning</span>, <span className="text-orange-400">Salesforce Development</span>, <span className="text-green-400">MERN Stack</span>, and <span className="text-blue-400">Competitive Programming</span>.
+                            I am <span className="text-cyan-400 font-bold">Anikesh Sharma</span>, a B.Tech CSE student passionate about building intelligent and scalable software solutions. My journey spans <span className="text-purple-400">Machine Learning</span>, <span className="text-orange-400">Salesforce Development</span>, <span className="text-green-400">MERN Stack</span>, <span className="text-teal-400">Siemens Teamcenter X (PLM)</span>, and <span className="text-blue-400">Competitive Programming</span>.
                         </p>
                         <p>
                             Whether it's developing AI-powered applications, building full-stack web platforms, creating scalable Salesforce solutions with Apex, Lightning Web Components (LWC), and Flows, or solving algorithmic challenges, I enjoy turning innovative ideas into impactful products.

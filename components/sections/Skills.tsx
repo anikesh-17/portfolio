@@ -43,6 +43,18 @@ const skillCategories = [
         bg: "bg-sky-500/10"
     },
     {
+        title: "Siemens Teamcenter X",
+        icon: Database,
+        skills: [
+            "Teamcenter X",
+            "Product Lifecycle Management (PLM)",
+            "Siemens Teamcenter"
+        ],
+        color: "text-teal-400",
+        border: "border-teal-500/20",
+        bg: "bg-teal-500/10"
+    },
+    {
         title: "Web Development",
         icon: Layout,
         skills: ["HTML", "CSS", "React.js", "Node.js", "Express.js", "Flask", "Bootstrap"],
